@@ -1,0 +1,75 @@
+# Day 39 - Create a Docker Image from a Container
+
+## 📌 Task Overview
+
+As part of the 100 Days of DevOps Challenge on KodeKloud Engineer, the task was to create a new Docker image from an existing running container.
+
+## 🎯 Requirements
+
+- Server: Application Server 1 (`stapp01`)
+- Existing container: `ubuntu_latest`
+- New image name: `media:xfusion`
+
+## 🛠️ Implementation
+
+### 1. Connect to Application Server 1
+
+```bash
+ssh tony@stapp01
+```
+
+### 2. Check Running Containers
+
+```bash
+sudo docker ps
+```
+
+Verified that the `ubuntu_latest` container was running.
+
+### 3. Create an Image from the Container
+
+```bash
+sudo docker commit ubuntu_latest media:xfusion
+```
+
+This command creates a new Docker image from the current filesystem state of the container.
+
+### 4. Verify the Docker Image
+
+```bash
+sudo docker images
+```
+
+### Expected Output
+
+```text
+REPOSITORY   TAG       IMAGE ID
+media        xfusion   99f4b4a18f6e
+ubuntu       latest    5460c829cde1
+```
+
+## 📚 Key Learnings
+
+- `docker ps` lists running containers.
+- `docker commit` creates a new image from a container.
+- Docker images can be created from existing containers.
+- Docker image names consist of a repository name and a tag.
+- The syntax `repository:tag` identifies a specific image version.
+
+## 📸 Screenshots
+
+### Task
+![Day 39 Task](Picture/Screenshots/Day-39-Task.png)
+
+### Solution
+![Day 39 Solution](Picture/Screenshots/Day-39-Solution.png)
+
+## ✅ Task Status
+
+**Completed Successfully!**
+
+- Platform: KodeKloud Engineer
+- Challenge: 100 Days of DevOps
+- Day: 39
+- Image created: `media:xfusion`
+
