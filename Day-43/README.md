@@ -2,7 +2,7 @@
 
 ## Objective
 
-Deploy an Nginx-based Docker container on Application Server 2 using the `nginx:alpine-perl` image.
+Deploy an Nginx container on Application Server 2 using the `nginx:alpine-perl` Docker image.
 
 ## Requirements
 
@@ -17,19 +17,13 @@ Deploy an Nginx-based Docker container on Application Server 2 using the `nginx:
 
 ## Implementation
 
-### 1. Connect to App Server 2
-
-```bash
-ssh steve@stapp02
-```
-
-### 2. Pull the Nginx Image
+### 1. Pull the Nginx Image
 
 ```bash
 sudo docker pull nginx:alpine-perl
 ```
 
-### 3. Create and Start the Container
+### 2. Create and Start the Container
 
 ```bash
 sudo docker run -d \
@@ -38,13 +32,13 @@ sudo docker run -d \
   nginx:alpine-perl
 ```
 
-### 4. Verify the Container
+### 3. Verify the Container
 
 ```bash
 sudo docker ps
 ```
 
-Expected configuration:
+### Expected Configuration
 
 - Container name: `official`
 - Image: `nginx:alpine-perl`
@@ -60,19 +54,15 @@ Expected configuration:
 - `-p` maps a host port to a container port.
 - `docker ps` lists running containers.
 
-## Screenshots
+## Screenshot
 
 ### Task Screenshot
 
 ![Day 43 Task](Picture/Screenshots/Day-43-Task.png)
 
-### Solution Screenshot
-
-![Day 43 Solution](Picture/Screenshots/Day-43-Solution.png)
-
 ## Outcome
 
-Successfully pulled the `nginx:alpine-perl` image and created a Docker container named `official` with host port `5000` mapped to container port `80`.
+Successfully pulled the `nginx:alpine-perl` image and created a container named `official`, mapping host port `5000` to container port `80`.
 
 **Status: Completed**
 
