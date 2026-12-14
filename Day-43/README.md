@@ -70,10 +70,6 @@ Expected configuration:
 
 ![Day 43 Solution](Picture/Screenshots/Day-43-Solution.png)
 
-### Verification Screenshot
-
-![Day 43 Verification](Picture/Screenshots/Day-43-Verification.png)
-
 ## Outcome
 
 Successfully pulled the `nginx:alpine-perl` image and created a Docker container named `official` with host port `5000` mapped to container port `80`.
