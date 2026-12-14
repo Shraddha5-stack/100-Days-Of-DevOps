@@ -54,11 +54,6 @@ sudo docker ps
 - `-p` maps a host port to a container port.
 - `docker ps` lists running containers.
 
-## Screenshot
-
-### Task Screenshot
-
-![Day 43 Task](Picture/Screenshots/Day-43-Task.png)
 
 ## Outcome
 
